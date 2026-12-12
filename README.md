@@ -124,3 +124,7 @@ LinkedIn: https://www.linkedin.com/in/golden-gabula-610a21266
 ---
 
 Developed independently for practical learning and professional portfolio purposes.
+
+## Development Environment
+
+This project is maintained using Visual Studio Code and Git.
